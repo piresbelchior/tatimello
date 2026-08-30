@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tatiane Mello — Jazz Funk no Rio | Aqui ninguém dança pela metade</title>
+<title>Tatiane Mello — Aulas de Jazz Funk no Rio de Janeiro</title>
 <meta name="description" content="Tatiane Mello, professora de Jazz Funk no Rio de Janeiro. Turma, aulão, aulas particulares e coreografia sob encomenda. Fala comigo no WhatsApp.">
 
 <!-- =====================================================================
@@ -17,7 +17,7 @@
      ===================================================================== -->
 
 <meta property="og:title" content="Tatiane Mello — Jazz Funk no Rio">
-<meta property="og:description" content="Aqui ninguém dança pela metade, baby. Turma, aulão e particulares de Jazz Funk no Rio.">
+<meta property="og:description" content="Aulas de Jazz Funk no Rio: turma, aulão, particulares e coreografia sob encomenda.">
 <meta property="og:type" content="website">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -128,6 +128,7 @@
     letter-spacing:.01em;
     font-size:clamp(52px,15vw,88px);
     margin-bottom:20px;
+    text-align:center;
   }
   .bordao .l{display:block}
   .bordao .em{color:var(--magenta)}
@@ -151,9 +152,15 @@
     font-size:17px;
     color:var(--rosa);
     max-width:34ch;
-    margin-bottom:26px;
+    margin:0 auto 26px;
+    text-align:center;
   }
   .sub b{color:var(--creme);font-weight:600}
+
+  /* bloco de texto corrido (sobre o Jazz Funk) */
+  .sobre p{font-size:16px;color:var(--rosa);margin-bottom:14px}
+  .sobre p:last-child{margin-bottom:0}
+  .sobre b{color:var(--creme);font-weight:600}
 
   /* ---------- BOTOES / BLOCOS ---------- */
   .btn{
@@ -177,6 +184,7 @@
     margin-bottom:2px;
   }
   .btn .t{display:block;font-size:19px;line-height:1.2}
+  .btn .hora{display:block;font-size:13px;line-height:1.3;margin-top:6px;opacity:.85;font-weight:600}
   .btn .arrow{
     flex:none;
     width:34px;height:34px;
@@ -326,16 +334,12 @@
       <img src="hero.jpg" alt="Tatiane Mello dançando Jazz Funk no estúdio" />
     </div>
 
-    <h1 class="bordao reveal d2" aria-label="Aqui ninguém dança pela metade">
-      <span class="l" aria-hidden="true">Aqui ninguém</span>
-      <span class="l" aria-hidden="true"><span class="em">dança</span></span>
-      <span class="l" aria-hidden="true"><span class="split">
-        <span class="h top">pela metade</span>
-        <span class="h bot">pela metade</span>
-      </span></span>
+    <h1 class="bordao reveal d2" aria-label="Vem dançar Jazz Funk">
+      <span class="l" aria-hidden="true">Vem dançar</span>
+      <span class="l" aria-hidden="true"><span class="em">Jazz Funk</span></span>
     </h1>
 
-    <p class="sub reveal d3">Professora de Jazz Funk no Rio. <b>Te faço rir primeiro e dançar por inteiro depois.</b> Não precisa saber dançar — precisa querer se soltar, baby.</p>
+    <p class="sub reveal d3">Fala, galera! Aqui é a <b>Tati</b> — professora e coreógrafa de Jazz Funk no Rio. Vem conhecer as minhas aulas! A gente trabalha <b>movimento, musicalidade e presença</b>. No seu tempo, no seu nível. Não precisa já saber dançar. Só precisa querer dançar!</p>
 
     <!-- CTA principal (WhatsApp) -->
     <a class="btn cta-hero reveal d3"
@@ -347,15 +351,33 @@
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
 
+    <!-- SOBRE O JAZZ FUNK -->
+    <p class="rotulo">O que é Jazz Funk</p>
+    <div class="sobre">
+      <p>Uma dança que une a técnica do <b>Jazz Dance</b> com a energia do <b>Hip Hop</b> e das danças urbanas. Ganhou o mundo nos videoclipes, shows e performances do pop — é linguagem de palco.</p>
+      <p>Na aula, a gente vai além do passo: <b>performance, interpretação musical e presença</b>. Movimentos que alternam o rápido e o lento, isolamentos de cabeça, ombros e quadril — trabalhando musicalidade, expressão e consciência corporal.</p>
+    </div>
+
     <!-- BLOCOS DE ACAO -->
     <p class="rotulo">Como a gente dança junto</p>
     <div class="blocos">
 
       <a class="btn bloco-fill"
-         href="https://wa.me/5521981799171?text=Oi%20Tati!%20Vim%20pelo%20site%2C%20quero%20saber%20da%20turma%20de%20Jazz%20Funk%20e%20do%20aul%C3%A3o">
+         href="https://wa.me/5521981799171?text=Oi%20Tati!%20Vim%20pelo%20site%2C%20quero%20entrar%20na%20turma%20de%20Jazz%20Funk%20do%20Clubescola%2C%20no%20Anil">
         <span class="txt">
-          <span class="k">Turma & aulão · zona oeste RJ</span>
-          <span class="t">Entrar na turma de Jazz Funk</span>
+          <span class="k">Turma · Anil, Zona Oeste</span>
+          <span class="t">Clubescola Instituto de Dança</span>
+          <span class="hora">Sexta-feira · 19h às 20h30</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="btn bloco-fill"
+         href="https://wa.me/5521981799171?text=Oi%20Tati!%20Vim%20pelo%20site%2C%20quero%20entrar%20na%20turma%20de%20Jazz%20Funk%20da%20Escola%20F%C3%A1bio%20Castro%2C%20na%20Cidade%20de%20Deus">
+        <span class="txt">
+          <span class="k">Turma · Cidade de Deus / Jacarepaguá</span>
+          <span class="t">Escola de Dança Fábio Castro</span>
+          <span class="hora">Segunda e quarta · 19h às 20h</span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
@@ -426,7 +448,7 @@
     <footer>
       <p class="nome">Tatiane Mello</p>
       <p class="loc">Jazz Funk · Rio de Janeiro · zona oeste</p>
-      <p class="frase">Não sinto pela metade, baby — eu exagero. 🌹</p>
+      <p class="frase">Te espero na aula. 🌹</p>
     </footer>
 
   </main>
